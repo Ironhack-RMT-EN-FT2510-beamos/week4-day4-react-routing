@@ -15,6 +15,16 @@ function UserDetails() {
 
   //todo if the name in the url doesn't match one of the names in the list, generate an error
 
+  // guard clause for handling potential errors
+  if (!userToRender) {
+    // if userToRender does not exist (null, undefined, "")
+    return (
+      <div>
+        <h3>No user found with that ID</h3>
+      </div>
+    )
+  }
+
   return (
     <div>
       
